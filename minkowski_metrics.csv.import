@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://wotj5guq4xmq"
+
+[deps]
+
+files=["res://minkowski_metrics.id.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.time.translation", "res://minkowski_metrics.timestamp.translation"]
+
+source_file="res://minkowski_metrics.csv"
+dest_files=["res://minkowski_metrics.id.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.n.translation", "res://minkowski_metrics.time.translation", "res://minkowski_metrics.timestamp.translation"]
+
+[params]
+
+compress=true
+delimiter=0
